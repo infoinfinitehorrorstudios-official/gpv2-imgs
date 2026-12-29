@@ -1,0 +1,5 @@
+.controller.xbox {
+    background: url("https://infoinfinitehorrorstudios-official.github.io/gpv2-imgs/sakura_controller_v1.svg") no-repeat;
+    /* Falls die Größe nicht ganz passt, kannst du width/height anpassen: */
+    /* background-size: contain; */
+}
